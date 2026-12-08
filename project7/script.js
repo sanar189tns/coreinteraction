@@ -56,12 +56,14 @@ inputBox.addEventListener('input', () => {
 });
 
 container.addEventListener('mouseenter',function(){
-    container.style.rotate = "180deg";
-    message.style.rotate = "180deg";
+    container.style.rotate = "-180deg";
+    message.style.rotate = "-90deg";
 });
 container.addEventListener('mouseleave',function(){
     container.style.rotate = "0deg";
-    message.style.rotate = "0deg";    
+    message.style.rotate = "0deg";
+    message.style.top = "48%"   
+    message.style.left = "48%"
 });
 
 

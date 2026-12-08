@@ -7,6 +7,13 @@ var starsButton = document.querySelector("#stars-button");
 var messageButton = document.querySelector("#message-button");
 var resetButton = document.querySelector("#reset-button");
 
+appearButton.style.background = "red";
+colorButton.style.background = "orange";
+roundButton.style.background = "yellow";
+starsButton.style.background = "green";
+messageButton.style.background = "blue";
+resetButton.style.background = "purple"; 
+
 appearButton.addEventListener("click", function() {
     for (var counter = 0; counter < 50; counter++) {
 			var div = document.createElement("div");
@@ -20,14 +27,20 @@ appearButton.addEventListener("click", function() {
 			div.style.backgroundColor = "white";
 			container.appendChild(div);
 		}
+    let droplet = new Audio('droplet.m4a');
+    droplet.play();
 });
 
 colorButton.addEventListener("click", function() {
     container.style.backgroundColor = `rgb(${Math.floor(Math.random() * 256)}, ${Math.floor(Math.random() * 256)}, ${Math.floor(Math.random() * 256)})`;
+    let colorChange = new Audio('color-change.m4a');
+    colorChange.play();
 });
 
 roundButton.addEventListener("click", function() {
     container.style.borderRadius = "50%";
+    let round = new Audio('round.m4a');
+    round.play();
 });
 
 messageButton.addEventListener("click", function() {
@@ -35,6 +48,8 @@ messageButton.addEventListener("click", function() {
     message.style.top = '48%';
     message.style.left = '48%';
     message.style.transform = 'translate(-50%, -50%)';
+    let typeSound = new Audio('type.m4a');
+    typeSound.play();
 
 });
 
@@ -47,6 +62,8 @@ starsButton.addEventListener("click", function() {
     stars.style.top = Math.random() * 90 + "vh";
     stars.style.fontSize = Math.floor(Math.random() * 50) + 10 + "px";
     stars.style.color = "white";
+    let shine = new Audio('shine.m4a');
+    shine.play();
 });
 const inputBox = document.getElementById('text-input');
   const changetext = document.getElementById('message');
@@ -74,4 +91,6 @@ resetButton.addEventListener("click", function() {
     while (container.firstChild) {
     container.removeChild(container.firstChild);
     }
+    let rewind = new Audio('rewind.m4a');
+    rewind.play();
 });
